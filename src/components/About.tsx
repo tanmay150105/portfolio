@@ -21,8 +21,12 @@ export function About() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div>
             <p className="mb-6" style={{ color: 'white' }}>
-              I enjoy exploring hardware through disassembly and repair, while building strong skills in C++ and full‑stack development. 
-              My goal is to connect hardware and software to create systems I can test, improve, and learn from in real‑world environments..
+              I'm a B.Tech CSE student at Dr. ADGIPS, GGSIPU who approaches every problem with one question:
+              what breaks this, and how do I prevent it structurally? My work spans face recognition systems,
+              multi-engine cybersecurity threat detection, autonomous AI agents, and disaster analytics pipelines —
+              each built with explicit architecture decisions and documented trade-offs. I understand every system
+              I build, including what I chose not to do and why. I'm not chasing features — I'm building things
+              that are correct, maintainable, and honest about their own limitations.
             </p>
           </div>
 
@@ -43,10 +47,10 @@ export function About() {
                 </div>
                 <div>
                   <h4 className="mb-2" style={{ color: 'var(--deep-navy)' }}>
-                    Hardware Explorer
+                    Architecture First
                   </h4>
                   <p style={{ color: 'var(--light-gray)' }}>
-                    Disassembly, repair, sensors, and hands-on learning
+                    System design, documented trade-offs, and root-cause thinking before a single line of code is written
                   </p>
                 </div>
               </div>
@@ -67,10 +71,10 @@ export function About() {
                 </div>
                 <div>
                   <h4 className="mb-2" style={{ color: 'var(--deep-navy)' }}>
-                    Problem Solver
+                    Privacy & Security by Design
                   </h4>
                   <p style={{ color: 'var(--light-gray)' }}>
-                    Tackling challenges physically and digitally
+                    Data protection and threat resilience built as structural constraints — not afterthoughts or config flags
                   </p>
                 </div>
               </div>

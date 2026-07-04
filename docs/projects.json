@@ -1,31 +1,31 @@
 [
   {
     "title": "TechStore E-Commerce Platform",
-    "description": "- Developed a full-stack application to ensure an end-to-end software engineering lifecycle within a 1-month period.\n- Implemented secure multi-component architecture with JWT authentication, RESTful API development, and MySQL database integration.\n- Applied best practices in modular code structure, user authentication, and data management for scalable deployment.",
-    "tags": ["React", "Node.js", "MySQL", "JWT"],
+    "description": "- Independently scoped, architected, and delivered a production-grade full-stack e-commerce platform within a 1-month internship timeline — no team, no handholding, no pre-built scaffolding.\n- Designed the backend from scratch: Node.js/Express REST APIs, MySQL schema with relational integrity, and JWT-based authentication with role-aware access control for buyers and admins.\n- Applied MVC separation across the entire codebase — controllers, routes, and models kept cleanly decoupled so each layer could be reasoned about and iterated on independently.\n- Built a Vanilla JS/HTML/CSS frontend without framework overhead, keeping the client-side footprint minimal while maintaining full product interactivity and an end-to-end user flow.\n- Managed the complete software delivery lifecycle solo: requirements analysis, system design, implementation, testing, and submission — project approved for CodeAlpha completion certification.",
+    "tags": ["Node.js", "Express.js", "MySQL", "JWT", "Vanilla JS"],
     "githubUrl": "https://github.com/tanmay150105/CodeAlpha_techstore",
     "liveUrl": "https://tanmay150105.github.io/CodeAlpha_techstore/",
     "image": "images/project1.png"
   },
   {
     "title": "Disaster Management Control Grid",
-    "description": "- Built a data-driven dashboard for real-time disaster response and resource allocation.\n- Applied analytical modeling and data interpretation to live incident data using Pandas and Data Visualization.\n- Derived actionable technical insights from complex datasets for decision support.\n- Automated alerting and reporting for rapid decision-making during disaster events.",
-    "tags": ["Python", "Pandas", "Data Visualization"],
+    "description": "- Built an end-to-end analytical pipeline over a real-world disaster relief dataset using Pandas for multi-variable wrangling across incident records, geographic identifiers, and response timelines.\n- Surfaced incident severity patterns, regional response gaps, and coordination bottlenecks — the analysis question drove what to visualize, not the other way around.\n- Designed outputs as decision-relevant insights framed for coordination use cases: each visualization answers a specific operational question, not just a chart for chart's sake.\n- Published as a reproducible Kaggle Notebook with documented methodology — structured for analyst handoff, not just personal exploration.\n- Demonstrated that data work is most valuable when framed around a decision, not a dataset.",
+    "tags": ["Python", "Pandas", "Data Visualization", "Kaggle"],
     "notebook": "https://www.kaggle.com/code/tanmayjain1515/disaster-relief-notification-agent",
     "image": "images/project2.png"
   },
   {
-  "title": "AI Attendance System",
-  "description":"- Automated attendance tracking using real-time facial recognition.\n- Prevents proxy attendance and manual logging via high-accuracy biometrics.\n- Logs real-time entry timestamps and tracks daily attendance statistics.\n- Offers a full control for fast enrollment and instant reporting.",
-  "tags": ["Python","OpenCV","Machine Learning","Face Recognition"],
-  "githubUrl": "https://github.com/tanmay150105/ai-attendance",
-  "image": "images/project3.png"
+    "title": "AI Attendance System",
+    "description": "- Designed the full system architecture before writing code — chose MediaPipe Face Mesh for landmark-based embedding extraction (1434-dim vectors), trading raw benchmark accuracy for deployment simplicity and zero server-side data persistence.\n- Built identity matching on L2-normalized embeddings with cosine similarity; enforced strict 1-to-1 match constraints and hard quality gates (face ≥ 120×120 px) to make false positives structurally impossible rather than statistically unlikely.\n- Implemented multi-image aggregation with early stopping — accounts for real classroom lighting variance rather than overstating single-shot detection reliability.\n- Privacy-first by architecture: face embeddings never leave the local runtime — no cloud API calls, no persistent image storage — a structural decision, not a configuration option.\n- System limitations documented explicitly alongside design decisions; the README is a design document, not just a setup guide.",
+    "tags": ["Python", "MediaPipe", "NumPy", "Face Recognition"],
+    "githubUrl": "https://github.com/tanmay150105/ai-attendance",
+    "image": "images/project3.png"
   },
   {
-  "title": "Kaggriculture Orchestrator",
-  "description": "- Autonomous farm optimizer built on Gemini 2.5 and explicit Model Context Protocol tool patterns.\n- Resilient multi-tier model routing with a high-fidelity local fallback survival engine.\n- Prevents platform state amnesia using persistent multi-action loops and inter-turn JSON memory hydration\n- Actively neutralizes climate and economic shocks via dynamic physics mapping and resource allocation.",
-  "tags": ["Python","Model Context Protocol","Autonomous Agents"],
-  "githubUrl": "https://github.com/tanmay150105/kaggiculture_agents",
-  "image": "images/project4.png"
- }
+    "title": "Kaggriculture Orchestrator",
+    "description": "- Built a multi-agent autonomous farm simulation on a tiered Gemini 2.5 API cascade (Flash → Flash-Lite → deterministic rule fallback), ensuring zero-downtime operation even under API quota exhaustion or model unavailability.\n- Implemented explicit MCP (Model Context Protocol) tool patterns — each agent action is a declared, typed tool call rather than free-form generation, making the system auditable and deterministic by design.\n- Solved inter-turn state amnesia using persistent JSON memory hydration: farm state, crop lifecycle data, and resource allocations survive across agent loops without relying on the model's context window.\n- Built an adversarial stress-testing harness with three environmental phases (drought, market shock, flood) to validate agent resilience under compounding, real-world failure conditions.\n- Dynamic physics mapping grounds agent responses in simulated soil moisture, crop growth models, and market price volatility — decisions emerge from modeled reality, not rule matching.",
+    "tags": ["Python", "Gemini 2.5", "Model Context Protocol", "Autonomous Agents"],
+    "githubUrl": "https://github.com/tanmay150105/kaggiculture_agents",
+    "image": "images/project4.png"
+  }
 ]

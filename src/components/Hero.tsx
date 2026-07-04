@@ -45,15 +45,16 @@ export function Hero() {
               marginBottom: 18,
             }}
           >
-            Curious Tech Fixer | Disassembly & Repair Enthusiast | Aspiring Full-Stack Developer | CS @ ADGITM'27
+            Systems Thinker · Software Developement · AI & Security · B.Tech CS @ ADGIPS '27
           </h2>
 
           <p
             className="mb-8 max-w-2xl mx-auto"
             style={{ color: 'var(--light-gray)', fontSize: '1.125rem' }}
           >
-            I enjoy opening things up, understanding how they work, fixing what’s broken, and learning how hardware and software come together.
-            I’m building strong skills in C++ (DSA & OOP) and full-stack development while staying close to hands-on hardware exploration.
+            I design systems before writing code — always asking what breaks this, and how to prevent it structurally.
+            My work spans face recognition backends, multi-engine cybersecurity threat detection, and data analytics pipelines.
+            Strongest in C++ and system fundamentals, with practical delivery across full-stack, Python, and AI tooling.
           </p>
 
           <div className="flex gap-4 justify-center flex-wrap">

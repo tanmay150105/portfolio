@@ -25,7 +25,7 @@ export function Projects() {
     if (typeof window === 'undefined') return 3;
     if (window.innerWidth < 768) return 1;
     if (window.innerWidth < 1024) return 2;
-    return 3;
+    return 2;  
   };
 
   // Fill with placeholders
@@ -116,12 +116,12 @@ export function Projects() {
             <ChevronLeft size={24} />
           </button>
           {/* Cards Row */}
-          <div className="flex gap-8 justify-center" style={{ maxWidth: `${cardsPerSlide * 400 + (cardsPerSlide - 1) * 32}px`, margin: '0 auto' }}>
+          <div className="flex gap-8 justify-center w-full" style={{ maxWidth: `${cardsPerSlide * 500 + (cardsPerSlide - 1) * 32}px`, margin: '0 auto' }}>
             {slideProjects.map((project, index) => (
               <div
                 key={index}
-                className="project-card flex-shrink-0 rounded-3xl overflow-hidden transition-all duration-300 hover:scale-103 flex flex-col"
-                style={{ width: '380px', minWidth: '320px', maxWidth: '400px', background: project.isPlaceholder ? 'linear-gradient(135deg, #fefefe 0%, #ecfeff 50%, #f0fdf4 100%)' : 'white', border: `1px solid var(--slate-gray)`, boxShadow: '0 4px 20px rgba(112, 119, 147, 0.1)', minHeight: 0, height: '700px', display: 'flex', flexDirection: 'column', justifyContent: 'flex-start' }}
+                className="project-card flex-shrink-0 rounded-3xl overflow-hidden transition-all duration-300 hover:scale-[1.02] flex flex-col"
+                style={{ width: '100%', minWidth: '320px', maxWidth: '500px', background: project.isPlaceholder ? 'linear-gradient(135deg, #fefefe 0%, #ecfeff 50%, #f0fdf4 100%)' : 'white', border: `1px solid var(--slate-gray)`, boxShadow: '0 4px 20px rgba(112, 119, 147, 0.1)', minHeight: '700px', height: 'auto', display: 'flex', flexDirection: 'column', justifyContent: 'flex-start' }}
               >
                 {project.isPlaceholder ? (
                   // Placeholder Card
@@ -150,11 +150,11 @@ export function Projects() {
                 ) : (
                   // Regular Project Card
                   <>
-                    <div className="relative overflow-hidden h-48 flex-shrink-0">
+                    <div className="relative overflow-hidden h-64 flex-shrink-0">
                       <img
                         src={`${import.meta.env.BASE_URL}${project.image}`}
                         alt={project.title}
-                        className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                        className="w-full h-full object-contain transition-transform duration-500 hover:scale-110"
                         loading="lazy"
                       />
                     </div>
