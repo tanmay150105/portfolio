@@ -1,4 +1,4 @@
-import { Heart, Coffee } from 'lucide-react';
+import { ShieldCheck, Layers } from 'lucide-react';
 
 export function About() {
   return (
@@ -20,13 +20,11 @@ export function About() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="mb-6" style={{ color: 'white' }}>
-              I'm a B.Tech CSE student at Dr. ADGIPS, GGSIPU who approaches every problem with one question:
-              what breaks this, and how do I prevent it structurally? My work spans face recognition systems,
-              multi-engine cybersecurity threat detection, autonomous AI agents, and disaster analytics pipelines —
-              each built with explicit architecture decisions and documented trade-offs. I understand every system
-              I build, including what I chose not to do and why. I'm not chasing features — I'm building things
-              that are correct, maintainable, and honest about their own limitations.
+            <p className="mb-6" style={{ color: 'white', lineHeight: 1.8 }}>
+              I&apos;m a B.Tech CSE student at Dr. Akhilesh Das Gupta Institute of Professional Studies, GGSIPU (CGPA 9.0/10.0)
+              building a foundation in C++, Python, SQL, and Linux. Across my coursework and projects, I focus on breaking
+              problems into separate modules, handling missing data or API failures with local fallbacks, and documenting
+              known system limitations clearly.
             </p>
           </div>
 
@@ -41,16 +39,16 @@ export function About() {
               <div className="flex items-start gap-4">
                 <div
                   className="p-3 rounded-xl"
-                  style={{ background: 'var(--primary-mint)', opacity: 0.2 }}
+                  style={{ background: 'rgba(59, 186, 156, 0.15)' }}
                 >
-                  <Heart size={24} style={{ color: 'var(--primary-mint)' }} />
+                  <Layers size={24} style={{ color: 'var(--primary-mint)' }} />
                 </div>
                 <div>
                   <h4 className="mb-2" style={{ color: 'var(--deep-navy)' }}>
-                    Architecture First
+                    Modular Code &amp; Fallbacks
                   </h4>
                   <p style={{ color: 'var(--light-gray)' }}>
-                    System design, documented trade-offs, and root-cause thinking before a single line of code is written
+                    Separating logic from APIs and state changes, with local fallbacks when external services fail.
                   </p>
                 </div>
               </div>
@@ -65,16 +63,16 @@ export function About() {
               <div className="flex items-start gap-4">
                 <div
                   className="p-3 rounded-xl"
-                  style={{ background: 'var(--primary-mint)', opacity: 0.2 }}
+                  style={{ background: 'rgba(59, 186, 156, 0.15)' }}
                 >
-                  <Coffee size={24} style={{ color: 'var(--primary-mint)' }} />
+                  <ShieldCheck size={24} style={{ color: 'var(--primary-mint)' }} />
                 </div>
                 <div>
                   <h4 className="mb-2" style={{ color: 'var(--deep-navy)' }}>
-                    Privacy & Security by Design
+                    Privacy &amp; Validation
                   </h4>
                   <p style={{ color: 'var(--light-gray)' }}>
-                    Data protection and threat resilience built as structural constraints — not afterthoughts or config flags
+                    Avoiding unnecessary disk storage, checking for data leakage, and testing edge cases before deployment.
                   </p>
                 </div>
               </div>

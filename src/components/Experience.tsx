@@ -22,7 +22,7 @@ export function Experience() {
 
           {/* Company + certificate badge */}
           <div className="flex flex-wrap items-center gap-3 mb-6">
-            <p style={{ color: 'var(--light-gray)', fontSize: '0.95rem', margin: 0, fontFamily:'inherit' }}>
+            <p style={{ color: 'var(--light-gray)', fontSize: '0.95rem', margin: 0, fontFamily: 'inherit' }}>
               CodeAlpha — Virtual Internship Program
             </p>
             <span
@@ -108,11 +108,9 @@ export function Experience() {
                 lineHeight: 1.75,
                 margin: 0,
               }}>
-                Received a custom project brief and independently delivered <strong style={{ color: 'var(--deep-navy)' }}>TechStore</strong> — a full-stack
-                e-commerce platform — within the internship timeline with zero team support. Built the complete
-                backend (Node.js/Express, MySQL, JWT auth) and a Vanilla JS frontend under MVC architecture,
-                managing every stage of the delivery lifecycle solo: requirements, design, implementation, and
-                testing. Project approved and completion certificate awarded by CodeAlpha.
+                Built <strong style={{ color: 'var(--deep-navy)' }}>TechStore</strong>, a full-stack e-commerce application for computer
+                components, within the internship timeline. Implemented the Node.js and Express REST backend with MySQL
+                tables, JWT authentication, and MVC folder separation alongside a Vanilla JavaScript, HTML, and CSS frontend.
               </p>
             </div>
 

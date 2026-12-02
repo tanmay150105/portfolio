@@ -2,51 +2,41 @@ import React from 'react';
 
 const skillCategories = [
   {
-    title: 'Proficient',
+    title: 'Core Languages',
     skills: [
-      'C++ — DSA & OOP',
-      'SQL / MySQL',
-      'Git & Version Control',
-      'Linux CLI',
+      'C++ (DSA & OOP)',
+      'Python',
+      'JavaScript',
+      'SQL',
     ],
   },
   {
-    title: 'Working Knowledge',
+    title: 'Backend & Databases',
     skills: [
-      'Python (scripting & logic)',
-      'JavaScript',
       'Node.js',
       'Express.js',
+      'Flask',
+      'REST APIs',
+      'MySQL',
     ],
   },
   {
-    title: 'Foundations',
+    title: 'Practices & Testing',
     skills: [
-      'System design',
-      'Modular architecture',
-      'Privacy-aware engineering',
-      'Root-cause analysis',
-      'Technical documentation',
+      'MVC & Modular Structure',
+      'Fallback & Cache Handling',
+      'Unit Testing (unittest / pytest)',
+      'In-Memory / Privacy-Aware Processing',
     ],
   },
   {
-    title: 'Tooling',
+    title: 'Tools & Environment',
     skills: [
-      'VS Code',
+      'Linux CLI',
+      'Git & GitHub',
       'Postman',
-      'ngrok',
-      'npm',
+      'VS Code',
       'Kaggle Notebooks',
-    ],
-  },
-  {
-    title: 'AWS Cloud — Currently Learning',
-    skills: [
-      'EC2, AMI, ASG, ELB',
-      'VPC, Subnets, NACLs, Security Groups',
-      'Lambda, ECS, EKS, Fargate',
-      'SQS, SNS, CloudFront',
-      'Route 53, IAM, CloudFormation',
     ],
   },
 ];
@@ -64,7 +54,7 @@ export function Skills() {
             style={{ background: 'var(--primary-mint)' }}
           />
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {skillCategories.map((cat, idx) => (
             <div
               key={idx}

@@ -32,7 +32,7 @@ export function Hero() {
             className="inline-block px-4 py-2 rounded-full mb-6"
             style={{ background: 'var(--slate-gray)', color: 'white' }}
           >
-            👋 Hi, I'm a Student Developer
+            👋 Hi, I&apos;m a B.Tech CSE Student
           </div>
 
           <h1 className="mb-6" style={{ color: 'var(--deep-navy)' }}>
@@ -45,16 +45,15 @@ export function Hero() {
               marginBottom: 18,
             }}
           >
-            Systems Thinker · Software Developement · AI & Security · B.Tech CS @ ADGIPS '27
+            Software Development · Backend &amp; Data Pipelines · B.Tech CSE @ ADGIPS &apos;27
           </h2>
 
           <p
             className="mb-8 max-w-2xl mx-auto"
             style={{ color: 'var(--light-gray)', fontSize: '1.125rem' }}
           >
-            I design systems before writing code — always asking what breaks this, and how to prevent it structurally.
-            My work spans face recognition backends, multi-engine cybersecurity threat detection, and data analytics pipelines.
-            Strongest in C++ and system fundamentals, with practical delivery across full-stack, Python, and AI tooling.
+            Final-year Computer Science student (CGPA 9.0/10.0) practicing C++ (DSA &amp; OOP), Python, SQL, and Linux.
+            My projects cover NSE return forecasting, quota-aware agent simulation, URL/SMS/QR scam checks, and face-recognition attendance.
           </p>
 
           <div className="flex gap-4 justify-center flex-wrap">
@@ -77,7 +76,7 @@ export function Hero() {
                 background: 'white',
               }}
             >
-              Let's Connect
+              Let&apos;s Connect
             </button>
           </div>
         </div>
