@@ -1,5 +1,13 @@
 [
   {
+    "title": "FogMode — Train Connection Risk & Protection System",
+    "description": "- Built a full-stack train-connection risk monitoring application that evaluates best-case and worst-case transfer buffers under arrival uncertainty to classify connections as safe, at_risk, or likely_missed.\n- Decoupled the Netlify-hosted HTML/CSS/JS frontend and Render-hosted FastAPI REST API from a scheduled AWS monitoring worker (EventBridge rate(1 minute) triggering AWS Lambda) backed by Amazon DynamoDB.\n- Implemented stale-data protection (skipping estimates older than 30 minutes), risk-transition event history tracking, alternative connecting train ranking, and Amazon SNS alert publishing.\n- Validated the risk-transition lifecycle (safe → at_risk → likely_missed → safe) via a Howrah Rajdhani → Mumbai Tejas Rajdhani scenario alongside 13 passing unittest cases.\n- Scoped honestly as a public demonstration prototype using user-provided/simulated estimates rather than a live railway feed or booking system.",
+    "tags": ["Python", "FastAPI", "AWS Lambda", "DynamoDB", "EventBridge"],
+    "githubUrl": "https://github.com/tanmay150105/FogMode",
+    "liveUrl": "https://fluffy-custard-5f177c.netlify.app/",
+    "image": "images/project7.png"
+  },
+  {
     "title": "IndiaStockLens",
     "description": "- Built an experimental forecasting pipeline for 20 NSE-listed equities to test whether rolling 30-, 60-, and 90-trading-day training windows improve next-day return estimates over larger historical windows.\n- Engineered 25 technical, lag, volatility, NIFTY 50, and sector-context features with strict chronological alignment and automated look-ahead leakage checks.\n- Compared Ridge Regression, Random Forest, and XGBoost via chronological walk-forward evaluation against a zero-return baseline, documenting honestly that only 8 of 180 combinations beat the baseline.\n- Decoupled offline model training (joblib artifacts and sidecar metadata) from a Flask REST API and interactive Chart.js dashboard, backed by local CSV caching fallbacks and 63 passing unit tests.\n- Framed strictly as a reproducible ML research and evaluation framework rather than an investment or trading tool.",
     "tags": ["Python", "Flask", "XGBoost", "scikit-learn", "Chart.js"],
